@@ -1,8 +1,7 @@
-# Example OpenSSH hardening. Do not apply until key-based login is tested.
+
 PermitRootLogin no
 PasswordAuthentication no
 PubkeyAuthentication yes
 MaxAuthTries 3
 LoginGraceTime 30
-# Replace with the actual administrative accounts on your lab VM:
 AllowUsers labadmin student
