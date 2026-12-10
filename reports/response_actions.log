@@ -1,0 +1,8 @@
+SSH AUTHENTICATION MONITOR - RESPONSE ACTIONS
+Mode: DRY-RUN
+Failed attempts: 97 | Invalid-user events: 31 | Accepted logins: 5
+
+Suggested: sudo ufw insert 1 deny from 203.0.113.45 to any port 22 proto tcp
+Suggested: sudo ufw insert 1 deny from 198.51.100.78 to any port 22 proto tcp
+Suggested: sudo ufw insert 1 deny from 192.0.2.114 to any port 22 proto tcp
+Suggested: sudo ufw insert 1 deny from 203.0.113.99 to any port 22 proto tcp

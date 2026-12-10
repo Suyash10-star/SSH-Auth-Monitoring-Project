@@ -1,0 +1,12 @@
+# Example only. Review your Ubuntu version and existing Fail2ban configuration.
+[DEFAULT]
+ignoreip = 127.0.0.1/8 ::1 10.10.1.0/24
+bantime = 1h
+findtime = 10m
+maxretry = 5
+
+[sshd]
+enabled = true
+port = ssh
+logpath = /var/log/auth.log
+banaction = ufw

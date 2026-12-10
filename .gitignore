@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+.pytest_cache/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
